@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "flutter-ui-template",
+      "description": "Plantilla de UI Flutter con drawer animado, grid de categorías y 4 temas de app (hotel, fitness, design course, intro animation). Usar para crear nuevas apps basadas en esta estética.",
+      "location": ".opencode/skills/flutter-ui-template.md"
+    }
+  ]
+}

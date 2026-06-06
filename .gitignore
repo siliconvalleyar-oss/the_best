@@ -1,0 +1,10 @@
+# Ignorar todo excepto los skills de opencode y docs
+/*
+!.opencode/
+!.opencode.json
+!.gitignore
+!README.md
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
